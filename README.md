@@ -1,7 +1,6 @@
 # RL Stock Trader — Deep Reinforcement Learning for Portfolio Management
 
-A PPO-based reinforcement learning agent trained to trade AAPL stock, built
-from scratch as a project for Amazon ML Summer School.
+A PPO-based reinforcement learning agent trained to trade AAPL stock.
 
 ---
 
